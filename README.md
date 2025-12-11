@@ -1,0 +1,2 @@
+# RagCHatbot
+Personal rag chatbot
